@@ -1,0 +1,6 @@
+{"group_id": "g-all-zero", "rewards": [0, 0, 0, 0], "response_tokens": [40, 44, 38, 41]}
+{"group_id": "g-all-one", "rewards": [1, 1, 1, 1], "response_tokens": [80, 76, 90, 84]}
+{"group_id": "g-mixed-a", "rewards": [0, 1, 0, 1], "response_tokens": [20, 70, 25, 66]}
+{"group_id": "g-mixed-b", "rewards": [1, 0, 0, 0], "response_tokens": [55, 18, 22, 16]}
+{"group_id": "g-short", "reward": 0, "response_tokens": 12}
+{"group_id": "g-short", "reward": 1, "response_tokens": 30}
